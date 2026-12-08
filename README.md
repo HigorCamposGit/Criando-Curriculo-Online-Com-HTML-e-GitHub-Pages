@@ -16,3 +16,14 @@ Currículo online desenvolvido com HTML5 e CSS3 para o desafio **Criando Seu Cur
 1. Clone o repositório:
    ```bash
    git clone [https://github.com/HigorCamposGit/Criando-Curriculo-Online-Com-HTML-e-GitHub-Pages.git](https://github.com/HigorCamposGit/Criando-Curriculo-Online-Com-HTML-e-GitHub-Pages.git)
+
+---
+
+## 🤝 Conecte-se Comigo
+
+<p align="center">
+  <img src="https://github.com/HigorCamposGit.png" width="100px" style="border-radius: 50%;" alt="Foto de Higor de Campos" /><br />
+  <b>Projeto atualizado por:</b> <a href="https://github.com/HigorCamposGit">Higor de Campos</a>
+</p>
+
+---
