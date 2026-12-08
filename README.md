@@ -3,7 +3,7 @@
 Currículo online desenvolvido com HTML5 e CSS3 para o desafio **Criando Seu Currículo Online Com HTML e GitHub Pages** da DIO, publicado com GitHub Pages.
 
 ## Demonstração Online
-* **Currículo publicado:** `https://higorcamposgit.github.io/Criando-Curriculo-Online-Com-HTML-e-GitHub-Pages/`
+* **Currículo publicado:** [Acessar Currículo Online](https://higorcamposgit.github.io/Criando-Curriculo-Online-Com-HTML-e-GitHub-Pages/)
 
 ## Seções Incluídas
 * **Dados Pessoais e Contato:** Nome, localização (Curitiba, PR), GitHub, LinkedIn e e-mail.
